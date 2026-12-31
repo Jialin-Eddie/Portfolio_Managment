@@ -1,0 +1,5 @@
+issuer,sector,years,yield_bp,portfolio_pct,benchmark_pct
+A,Utilities,2,400,45,25
+B,Industrials,4,475,30,25
+C,Financials,7,500,15,25
+D,Financials,10,550,10,25
