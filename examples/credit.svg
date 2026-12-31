@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 435" width="820" height="435">
+<title>Loss contribution by issuer under a 100 bp spread widening</title>
+<rect width="820" height="435" fill="#f4f7fb" rx="12"/>
+<g font-family="Arial, sans-serif" fill="#162e46">
+<text x="32" y="45" font-size="26" font-weight="bold">Where does the spread loss come from?</text>
+<text x="32" y="79" font-size="18">Synthetic zeros  /  +100 bp across issuers  /  loss in bp of starting value</text>
+<rect x="33" y="106" width="14" height="14" fill="#00776a"/>
+<text x="56" y="120" font-size="19">Portfolio   383.5 bp</text>
+<text x="33" y="176" font-size="19">Issuer A</text>
+<rect x="147" y="149" width="180.04" height="17" fill="#00776a"/>
+<text x="338.04" y="164" font-size="17">85.3</text>
+<text x="33" y="244" font-size="19">Issuer B</text>
+<rect x="147" y="217" width="236.11" height="17" fill="#00776a"/>
+<text x="394.11" y="232" font-size="17">111.9</text>
+<text x="33" y="312" font-size="19">Issuer C</text>
+<rect x="147" y="285" width="203.23" height="17" fill="#00776a"/>
+<text x="361.23" y="300" font-size="17">96.3</text>
+<text x="33" y="380" font-size="19">Issuer D</text>
+<rect x="147" y="353" width="190.00" height="17" fill="#00776a"/>
+<text x="348.00" y="368" font-size="17">90.0</text>
+<rect x="383" y="106" width="14" height="14" fill="#526fa1"/>
+<text x="406" y="120" font-size="19">Benchmark   526.2 bp</text>
+<rect x="147" y="172" width="100.02" height="17" fill="#526fa1"/>
+<text x="258.02" y="187" font-size="17">47.4</text>
+<rect x="147" y="240" width="196.76" height="17" fill="#526fa1"/>
+<text x="354.76" y="255" font-size="17">93.2</text>
+<rect x="147" y="308" width="338.72" height="17" fill="#526fa1"/>
+<text x="496.72" y="323" font-size="17">160.5</text>
+<rect x="147" y="376" width="475.00" height="17" fill="#526fa1"/>
+<text x="633.00" y="391" font-size="17">225.1</text>
+</g></svg>
